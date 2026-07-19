@@ -1,0 +1,22 @@
+# Core deep learning
+tensorflow>=2.15.0
+
+# Data & numerical
+numpy
+pandas
+
+# Image processing
+opencv-python
+imutils
+pillow
+
+# Visualization
+matplotlib
+seaborn
+
+# Metrics & utilities
+scikit-learn
+tqdm
+
+# Notebooks were developed on Google Colab.
+# The `google.colab` module is provided by the Colab runtime and is not installed via pip.

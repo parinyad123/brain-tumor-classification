@@ -1,0 +1,36 @@
+# Datasets (do not commit MRI images)
+data/
+dataset/
+datasets/
+*.zip
+
+# Trained models / weights (large binaries)
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+best_models/
+saved_models/
+checkpoints/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Private AI / RAG knowledge base (not for public repo)
+PROJECT_KNOWLEDGE.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
