@@ -2,6 +2,13 @@
 
 Classifying brain tumors from MRI scans into **4 classes** — *glioma*, *meningioma*, *pituitary*, and *no tumor* — using transfer learning. Several CNN architectures were compared, with a fine-tuned **VGG-19** achieving the best result at **~91% test accuracy**.
 
+> 🧠 **Mini project from Brain Code Camp — [BrainCode101](https://braincode101.github.io/)**
+> BrainCode101 is a programming-skills development program aimed at understanding the
+> relationship between behavior and brain signals through mathematical modeling and
+> artificial intelligence. It is run by a consortium of neuroscience and AI researchers from
+> **Chulalongkorn University**, **Mahidol University**, **King Mongkut's University of Technology
+> Thonburi (KMUTT)**, and the **National Nanotechnology Center (NANOTEC)**.
+
 📖 Read the full write-up on Medium: **[Deep Learning-Based Brain Tumor Classification Using VGG-19 and MRI](https://medium.com/@parinya.dg/deep-learning-based-brain-tumor-classification-using-vgg-19-and-mri-7ab8769c3ec4)** *(by Parinya Duangklang)*
 
 ---
