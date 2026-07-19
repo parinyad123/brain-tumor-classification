@@ -40,6 +40,16 @@ The final model (VGG-19, trained for 50 epochs) evaluated on the held-out test s
 
 ---
 
+## 📂 Dataset
+
+**Raw data:** [MRI Scans: Brain Tumor Image Dataset (Kaggle)](https://www.kaggle.com/datasets/josshhh/mri-scans-brain-tumor-image-dataset/data?select=brain_tumor)
+
+7,027 brain MRI images across 4 classes (*glioma, meningioma, pituitary, notumor*). After removing 319 duplicate images and balancing the classes, the final dataset contained **6,480 images (1,620 per class)**, split 70/15/15 into train/validation/test.
+
+> The dataset is **not** included in this repository (see `.gitignore`). Download it from the Kaggle link above to reproduce the notebooks.
+
+---
+
 ## 📁 Project Structure
 
 ```
